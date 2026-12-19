@@ -43,7 +43,7 @@ A Python-based sanctions name-screening demonstration using a synthetic watchlis
 - False-positive and false-negative considerations
 - Automated tests and evaluation rubric
 
-[View Sanctions Screening Project](projects/sanctions-screening-evaluation/README.md)
+[View Sanctions Screening Project](https://github.com/mrinalkumar-fincrime/financial-crime-ai-evaluation-portfolio/tree/main/projects/sanctions-screening-evaluation)
 
 ### 3. Fraud Detection & Transaction Risk Scoring
 
@@ -57,7 +57,7 @@ An explainable transaction risk-scoring engine using synthetic payment data.
 - Configurable risk scoring from 0–100
 - Automated Python tests and evaluation rubric
 
-[View Fraud Detection Project](projects/fraud-detection-risk-scoring/README.md)
+[View Fraud Detection Project](https://github.com/mrinalkumar-fincrime/financial-crime-ai-evaluation-portfolio/tree/main/projects/fraud-detection-risk-scoring)
 
 ## Engineering & Evaluation Approach
 
