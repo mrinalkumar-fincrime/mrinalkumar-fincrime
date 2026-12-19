@@ -59,6 +59,23 @@ An explainable transaction risk-scoring engine using synthetic payment data.
 
 [View Fraud Detection Project](https://github.com/mrinalkumar-fincrime/financial-crime-ai-evaluation-portfolio/tree/main/projects/fraud-detection-risk-scoring)
 
+
+### 4. Financial Crime AI Agent Evaluation Benchmark
+
+An engineering benchmark designed to evaluate AI coding agents on financial crime transaction-monitoring tasks.
+
+**Key features:**
+- Natural-language engineering task specification
+- Rolling-window structuring detection challenge
+- Functional and boundary-condition testing
+- Decimal-based monetary calculations
+- Objective 20-point evaluation rubric
+- Reference implementation and failure analysis
+- Automated Python tests
+
+[View AI Agent Evaluation Benchmark](https://github.com/mrinalkumar-fincrime/financial-crime-ai-evaluation-portfolio/tree/main/projects/financial-crime-ai-agent-evaluation)
+
+
 ## Engineering & Evaluation Approach
 
 My projects focus on:
