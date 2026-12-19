@@ -91,6 +91,6 @@ My projects focus on:
 
 ## Connect With Me
 
-- GitHub: https://github.com/mrinalkumar-fincrime
+- GitHub: (https://github.com/mrinalkumar-fincrime)
 - LinkedIn: (https://www.linkedin.com/in/mrinal333/)
 - Email: (contact2mrinalkumar@gmail.com)
