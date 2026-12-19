@@ -29,7 +29,7 @@ A Python-based transaction monitoring project using synthetic financial transact
 - Deterministic alert generation
 - Automated test cases and evaluation rubric
 
-[View AML Transaction Monitoring Project](projects/aml-transaction-monitoring/README.md)
+[View AML Transaction Monitoring Project](https://github.com/mrinalkumar-fincrime/financial-crime-ai-evaluation-portfolio/tree/main/projects/aml-transaction-monitoring)
 
 ### 2. Sanctions Screening Evaluation Lab
 
